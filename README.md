@@ -49,6 +49,9 @@ All features are activated by default when the plugin is activated.
 - **[Disable attachment pages](https://github.com/vinkla/headache/blob/96a91c7446efc70a1031d11a172e3dfb0164b6fa/headache.php#L222-L259)**  
   Prevents direct access to attachment pages and redirects them to 404, reducing potential SEO issues and security vulnerabilities.
 
+- **[Disable random content redirects](https://github.com/vinkla/headache/blob/5fb7ade4ae96b3e9af47d29d589b88332377eb78/headache.php#L52-L54)**  
+  Turns off the `/random/` endpoint that WordPress 7.2 enables by default, so visitors and bots can't be redirected to arbitrary posts.
+
 - **[Remove reserved attachment slugs](https://github.com/vinkla/headache/blob/96a91c7446efc70a1031d11a172e3dfb0164b6fa/headache.php#L261-L285)**  
   Uses UUIDs for attachment slugs instead of predictable names, preventing slug reservation conflicts and improving security.
 
