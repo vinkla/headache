@@ -49,6 +49,10 @@ add_filter('pings_open', '__return_false');
 // them in non-production environments.
 add_filter('wp_should_disable_pings_for_environment', '__return_true');
 
+// Disable random content redirects. WordPress 7.2 enables the /random/ endpoint
+// by default.
+add_filter('wp_enable_random_content_redirect', '__return_false');
+
 // Remove language dropdown on login screen.
 add_filter('login_display_language_dropdown', '__return_false');
 
